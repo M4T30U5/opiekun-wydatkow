@@ -47,7 +47,7 @@ async function render() {
   app.innerHTML = `
     <main>${await views[state.view]()}</main>
     <nav class="tabs">
-      ${tab('summary', 'Podsumowanie', '◔')}${tab('list', 'Transakcje', '≡')}${tab('add', 'Dodaj', '+')}${tab('import', 'Import', '⇪')}${tab('settings', 'Ustawienia', '⚙')}
+      ${tab('summary', 'Podsumowanie', '◑')}${tab('list', 'Transakcje', '≡')}${tab('add', 'Dodaj', '+')}${tab('import', 'Import', '⇪')}${tab('settings', 'Ustawienia', '⚙')}
     </nav>`;
 }
 const tab = (v: View, label: string, icon: string) =>
